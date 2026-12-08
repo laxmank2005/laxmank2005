@@ -1,10 +1,12 @@
 # 💫 About Me:
-Final-year B-Tech student focused on Full Stack Development  
-Open to collaborating on web and full stack projects  
-Building strong problem-solving skills and scalable applications  
-Currently exploring AI and DevOps  
-React , JavaScript, React, Node.js, and Express  
-I enjoy transforming ideas into clean, functional web experiences  
+Final-year B.Tech student in Electronics and Computer Engineering  
+Interested in Data Analytics, Data Science, and data-driven problem-solving  
+Working with Python, SQL, Pandas, NumPy, and databases  
+Exploring data cleaning, exploratory data analysis, and data visualization  
+Building projects involving structured data and database management  
+Currently learning statistics and machine learning fundamentals  
+Open to collaborating on data analytics and data science projects  
+Interested in turning raw data into meaningful insights and practical solutions
 
 ---
 
